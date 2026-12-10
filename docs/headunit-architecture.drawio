@@ -22,7 +22,7 @@
         <mxCell id="df40" value="&lt;b&gt;3 × Hirose DF40&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#465d72&quot;&gt;Board-to-board connectors&lt;/font&gt;" style="rounded=1;arcSize=15;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fillColor=#edf3fc;strokeColor=#97b5d8;fontColor=#224c79;spacing=3;" vertex="1" parent="wheel">
           <mxGeometry x="434" y="123" width="320" height="56" as="geometry" />
         </mxCell>
-        <mxCell id="24v" value="&lt;b&gt;24 V DC input&lt;/b&gt;" style="rounded=1;arcSize=15;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fillColor=#fdf4e6;strokeColor=#d2ad71;fontColor=#8a5515;spacing=3;" vertex="1" parent="wheel">
+        <mxCell id="24v" value="&lt;b&gt;24 V DC from traction battery&lt;/b&gt;" style="rounded=1;arcSize=15;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fillColor=#fdf4e6;strokeColor=#d2ad71;fontColor=#8a5515;spacing=3;" vertex="1" parent="wheel">
           <mxGeometry x="76" y="216" width="224" height="28" as="geometry" />
         </mxCell>
         <mxCell id="rails" value="&lt;b&gt;Headunit power&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#465d72&quot;&gt;5 V CM5 and peripheral rails&lt;/font&gt;" style="rounded=1;arcSize=15;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fillColor=#fdf4e6;strokeColor=#d2ad71;fontColor=#8a5515;spacing=3;" vertex="1" parent="carrier">
