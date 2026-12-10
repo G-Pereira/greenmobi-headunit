@@ -7,7 +7,7 @@
 	(lib_symbols)
 	(sheet
 		(at 209.55 67.31)
-		(size 29.21 25.4)
+		(size 29.21 52.07)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "display.kicad_sch"
-			(at 209.55 93.2946 0)
+			(at 209.55 119.9646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -83,6 +83,56 @@
 			(uuid "6eb1ad3c-3989-45c7-bf17-9bef0a98ddc2")
 			(effects (font (size 1.016 1.016)) (justify left))
 		)
+		(pin "DSI_D0_N" bidirectional
+			(at 209.55 91.44 180)
+			(uuid "4523c038-4a81-4429-9cbf-5002a87da3f8")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D0_P" bidirectional
+			(at 209.55 93.98 180)
+			(uuid "be40c08a-81f4-4268-842e-0e87a7650ca5")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D1_N" input
+			(at 209.55 96.52 180)
+			(uuid "fc963443-3a11-438b-8681-6874af4dd39e")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D1_P" input
+			(at 209.55 99.06 180)
+			(uuid "658d578e-42ac-4f8e-903f-c1194ce3da09")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_CLK_N" input
+			(at 209.55 101.6 180)
+			(uuid "46772576-2650-4a15-8e02-71babbbe7720")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_CLK_P" input
+			(at 209.55 104.14 180)
+			(uuid "0b73b3de-c85d-4956-8789-eef8abd24311")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D2_N" input
+			(at 209.55 106.68 180)
+			(uuid "343f30a2-6a25-471b-8113-ed71e10ad439")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D2_P" input
+			(at 209.55 109.22 180)
+			(uuid "a7893a9e-85ca-4990-ad46-85dda560978d")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D3_N" input
+			(at 209.55 111.76 180)
+			(uuid "720c90f8-663f-41c7-89c3-8a5e9ca6255b")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "DSI_D3_P" input
+			(at 209.55 114.3 180)
+			(uuid "f20f8028-64da-466a-b456-408ef9ccd868")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
 		(instances
 			(project "greenmobi-headunit"
 				(path "/79557e80-1d82-414a-b07b-4fe59d31f989"
@@ -93,7 +143,7 @@
 	)
 	(sheet
 		(at 125.73 73.66)
-		(size 41.91 22.86)
+		(size 41.91 45.72)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -119,7 +169,7 @@
 			)
 		)
 		(property "Sheetfile" "cpu.kicad_sch"
-			(at 125.73 97.1046 0)
+			(at 125.73 119.9646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -192,6 +242,56 @@
 		(pin "TP_RST_RELEASE" output
 			(at 167.64 83.82 0)
 			(uuid "58e4f8ec-a4ed-4693-b7cc-1e7f8b385eb8")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D0_N" bidirectional
+			(at 167.64 91.44 0)
+			(uuid "73796842-7ff6-49a1-a839-c27d1d5eef08")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D0_P" bidirectional
+			(at 167.64 93.98 0)
+			(uuid "bef2ea2c-25c6-466d-842c-50e272dd713c")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D1_N" output
+			(at 167.64 96.52 0)
+			(uuid "8e01503d-3379-4d7e-8949-1c719e416151")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D1_P" output
+			(at 167.64 99.06 0)
+			(uuid "913cc615-cfaf-4c85-b241-ee12addb1fd8")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_CLK_N" output
+			(at 167.64 101.6 0)
+			(uuid "4c2801ca-0fe2-487e-aa52-3bdef75515fb")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_CLK_P" output
+			(at 167.64 104.14 0)
+			(uuid "132137ff-a6a2-4622-accb-4ea4c1abab9f")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D2_N" output
+			(at 167.64 106.68 0)
+			(uuid "c9981f59-2062-4e72-a193-a95e3b2430ce")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D2_P" output
+			(at 167.64 109.22 0)
+			(uuid "b51243de-a206-44f5-82ea-a618fc864545")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D3_N" output
+			(at 167.64 111.76 0)
+			(uuid "59ab73c6-7561-4745-9a6d-6ea13a1ffb4a")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "DSI_D3_P" output
+			(at 167.64 114.3 0)
+			(uuid "faa8fcac-ab94-4c64-ab6e-16fcaee38270")
 			(effects (font (size 1.016 1.016)) (justify right))
 		)
 		(instances
@@ -647,5 +747,55 @@
 		(at 194.31 87.63 0)
 		(effects (font (size 1.016 1.016)) (justify left bottom))
 		(uuid "359835fe-efb2-4e76-a5d9-39eff30612dc")
+	)
+	(wire
+		(pts (xy 167.64 91.44) (xy 209.55 91.44))
+		(stroke (width 0) (type default))
+		(uuid "cfe0b4e5-9c91-48ab-90a9-8e581978b018")
+	)
+	(wire
+		(pts (xy 167.64 93.98) (xy 209.55 93.98))
+		(stroke (width 0) (type default))
+		(uuid "323acde9-a7be-472b-b3f8-fd227b73f480")
+	)
+	(wire
+		(pts (xy 167.64 96.52) (xy 209.55 96.52))
+		(stroke (width 0) (type default))
+		(uuid "06f6f185-ad8f-4f2e-b752-1286d965bb3b")
+	)
+	(wire
+		(pts (xy 167.64 99.06) (xy 209.55 99.06))
+		(stroke (width 0) (type default))
+		(uuid "0e1dc1f2-0ec9-44bd-ad9c-8d4b09f7f385")
+	)
+	(wire
+		(pts (xy 167.64 101.6) (xy 209.55 101.6))
+		(stroke (width 0) (type default))
+		(uuid "b56fc2dc-bf89-415e-91c5-94c3b072a414")
+	)
+	(wire
+		(pts (xy 167.64 104.14) (xy 209.55 104.14))
+		(stroke (width 0) (type default))
+		(uuid "4a0ff63f-41c4-49d8-b401-71585eff3a8b")
+	)
+	(wire
+		(pts (xy 167.64 106.68) (xy 209.55 106.68))
+		(stroke (width 0) (type default))
+		(uuid "275650b0-18d1-43a3-a3c1-1d325fe46d84")
+	)
+	(wire
+		(pts (xy 167.64 109.22) (xy 209.55 109.22))
+		(stroke (width 0) (type default))
+		(uuid "462a85d5-1050-4a89-89cc-37efc4bba020")
+	)
+	(wire
+		(pts (xy 167.64 111.76) (xy 209.55 111.76))
+		(stroke (width 0) (type default))
+		(uuid "9a7efcd8-f165-4a56-86a7-1e0024b126ca")
+	)
+	(wire
+		(pts (xy 167.64 114.3) (xy 209.55 114.3))
+		(stroke (width 0) (type default))
+		(uuid "bdb362a7-c5d6-4dc1-872d-f4def884f200")
 	)
 )

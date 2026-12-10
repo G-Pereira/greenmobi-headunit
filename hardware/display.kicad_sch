@@ -2510,7 +2510,7 @@
 		(uuid "424c2ab4-8596-463c-89c2-9de06c3ae07c")
 	)
 	(hierarchical_label "DSI_D0_N"
-		(shape input)
+		(shape bidirectional)
 		(at 242.57 93.98 180)
 		(effects
 			(font
@@ -2532,7 +2532,7 @@
 		(uuid "6068ac21-2569-4ea4-a423-52776c912d6b")
 	)
 	(hierarchical_label "DSI_D0_P"
-		(shape input)
+		(shape bidirectional)
 		(at 242.57 96.52 180)
 		(effects
 			(font
@@ -3417,5 +3417,15 @@
 		(at 135.89 48.26 0)
 		(effects (font (size 1.016 1.016)) (justify left bottom))
 		(uuid "d7d412c6-f8bf-4d7d-838b-6c67a8eecafa")
+	)
+	(text "DSI clock follows the panel pin names: J4.31 CLKN and J4.32 CLKP."
+		(at 118.11 127 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "d2763c68-2bb1-40f6-bf6c-f6ae779703a0")
+	)
+	(text "Section 3.1 reverses the clock descriptions. Confirm polarity before PCB routing."
+		(at 118.11 130.81 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "90c588ea-0e6e-4242-b047-1b1d70684473")
 	)
 )
