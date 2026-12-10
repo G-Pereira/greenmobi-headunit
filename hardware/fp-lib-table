@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "GreenMobi")(type "KiCad")(uri "${KIPRJMOD}/GreenMobi.pretty")(options "")(descr "GreenMobi carrier board footprints"))
+)

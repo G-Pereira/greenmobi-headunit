@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "greenmobi-headunit")(type "KiCad")(uri "${KIPRJMOD}/greenmobi-headunit.kicad_sym")(options "")(descr ""))
+)
