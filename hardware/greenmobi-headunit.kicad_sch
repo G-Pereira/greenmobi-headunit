@@ -7,7 +7,7 @@
 	(lib_symbols)
 	(sheet
 		(at 209.55 67.31)
-		(size 22.86 16.51)
+		(size 29.21 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "display.kicad_sch"
-			(at 209.55 84.4046 0)
+			(at 209.55 93.2946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66,6 +66,21 @@
 		(pin "BL_LED_K" input
 			(at 209.55 80.01 180)
 			(uuid "ca974bd4-1f23-4f3f-b78e-a0fc6225aa4b")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "VCC_1V8_S3" input
+			(at 209.55 82.55 180)
+			(uuid "83cd098d-1bb6-435a-8efe-fef4c0f27e40")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_RST_RELEASE" input
+			(at 209.55 85.09 180)
+			(uuid "b250cd63-9461-47fd-b90f-d2c5e7626df3")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "TP_RST_RELEASE" input
+			(at 209.55 87.63 180)
+			(uuid "6eb1ad3c-3989-45c7-bf17-9bef0a98ddc2")
 			(effects (font (size 1.016 1.016)) (justify left))
 		)
 		(instances
@@ -158,6 +173,26 @@
 			(at 125.73 93.98 180)
 			(uuid "fcec8dd2-3f10-457c-8f49-78f3598a9e15")
 			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_VDDI_EN" output
+			(at 167.64 76.2 0)
+			(uuid "aa57b06c-29f0-488a-9324-588fb4057831")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "LCD_VDDI_PG" input
+			(at 167.64 78.74 0)
+			(uuid "b9a7344d-df8f-42d1-9ca1-8902f336d65f")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "LCD_RST_RELEASE" output
+			(at 167.64 81.28 0)
+			(uuid "ce534042-ccd9-4b5b-8e35-49555585779f")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "TP_RST_RELEASE" output
+			(at 167.64 83.82 0)
+			(uuid "58e4f8ec-a4ed-4693-b7cc-1e7f8b385eb8")
+			(effects (font (size 1.016 1.016)) (justify right))
 		)
 		(instances
 			(project "greenmobi-headunit"
@@ -289,7 +324,7 @@
 	)
 	(sheet
 		(at 125.73 43.18)
-		(size 41.91 20.32)
+		(size 41.91 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -299,7 +334,7 @@
 		(fill (color 0 0 0 0))
 		(uuid "45753ac1-862c-4446-ac18-12a43f4281c0")
 		(property "Sheetname" "Power" (at 125.73 42.4684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
-		(property "Sheetfile" "power.kicad_sch" (at 125.73 64.9046 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(property "Sheetfile" "power.kicad_sch" (at 125.73 69.9846 0) (effects (font (size 1.27 1.27)) (justify left top)))
 		(pin "5V_CPU" output
 			(at 167.64 45.72 0)
 			(uuid "1c7f9b4f-169d-4a8b-8310-936a11afd8c8")
@@ -363,6 +398,16 @@
 		(pin "BL_FAULT" output
 			(at 125.73 60.96 180)
 			(uuid "ed651b09-069f-42d7-8c03-f0f176808547")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_VDDI_EN" input
+			(at 125.73 63.5 180)
+			(uuid "62437736-5222-46dc-b27c-10f104d0aa6a")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_VDDI_PG" output
+			(at 125.73 66.04 180)
+			(uuid "b1315800-045c-40cf-9202-780491f56e24")
 			(effects (font (size 1.016 1.016)) (justify left))
 		)
 		(instances (project "greenmobi-headunit" (path "/79557e80-1d82-414a-b07b-4fe59d31f989" (page "4"))))
@@ -513,4 +558,94 @@
 		)
 	)
 	(embedded_fonts no)
+	(wire
+		(pts (xy 167.64 76.2) (xy 170.18 76.2))
+		(stroke (width 0) (type default))
+		(uuid "7f9d11ae-8836-4975-a6ed-40ac3822a1c1")
+	)
+	(label "LCD_VDDI_EN"
+		(at 170.18 76.2 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "995ba5fa-fea5-4cef-8802-582623a6814d")
+	)
+	(wire
+		(pts (xy 167.64 78.74) (xy 170.18 78.74))
+		(stroke (width 0) (type default))
+		(uuid "b31c4090-3819-4c56-944f-57b6770e3d38")
+	)
+	(label "LCD_VDDI_PG"
+		(at 170.18 78.74 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "de5c9ec2-dd95-48f9-94fc-1383bda4683b")
+	)
+	(wire
+		(pts (xy 167.64 81.28) (xy 170.18 81.28))
+		(stroke (width 0) (type default))
+		(uuid "84f1d952-71be-4166-9b47-2967cd68e039")
+	)
+	(label "LCD_RST_RELEASE"
+		(at 170.18 81.28 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "92f2c6fb-ffeb-4ec8-a08d-3bc070280355")
+	)
+	(wire
+		(pts (xy 167.64 83.82) (xy 170.18 83.82))
+		(stroke (width 0) (type default))
+		(uuid "02b47925-d4d6-4046-b1df-b9c8456e027b")
+	)
+	(label "TP_RST_RELEASE"
+		(at 170.18 83.82 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "7be1334f-a916-43eb-9aeb-7812a42d7f08")
+	)
+	(wire
+		(pts (xy 125.73 63.5) (xy 104.14 63.5))
+		(stroke (width 0) (type default))
+		(uuid "2d42cfe9-c712-4b28-8767-4e0487a0157e")
+	)
+	(label "LCD_VDDI_EN"
+		(at 104.14 63.5 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "adaadc29-88e7-4656-b56c-5f2bc023a947")
+	)
+	(wire
+		(pts (xy 125.73 66.04) (xy 104.14 66.04))
+		(stroke (width 0) (type default))
+		(uuid "1c0254a7-05c2-46aa-992d-4f2afbae01fe")
+	)
+	(label "LCD_VDDI_PG"
+		(at 104.14 66.04 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "8a0a10b7-58ce-4f2a-97ae-d1364e0b3a85")
+	)
+	(wire
+		(pts (xy 209.55 82.55) (xy 194.31 82.55))
+		(stroke (width 0) (type default))
+		(uuid "da7d142d-766c-4a01-9ed0-8d0d0e6261a7")
+	)
+	(label "VCC_1V8_S3"
+		(at 194.31 82.55 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "f0060950-09c9-440f-8b34-48309d45a0dd")
+	)
+	(wire
+		(pts (xy 209.55 85.09) (xy 194.31 85.09))
+		(stroke (width 0) (type default))
+		(uuid "7e528d06-5183-443c-b2a1-240a3a478b5b")
+	)
+	(label "LCD_RST_RELEASE"
+		(at 194.31 85.09 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "adb58a59-4fee-4e3d-82c1-9a050c3b5352")
+	)
+	(wire
+		(pts (xy 209.55 87.63) (xy 194.31 87.63))
+		(stroke (width 0) (type default))
+		(uuid "2ccdd28c-e25c-4ba6-a1af-48573271a1dc")
+	)
+	(label "TP_RST_RELEASE"
+		(at 194.31 87.63 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "359835fe-efb2-4e76-a5d9-39eff30612dc")
+	)
 )
