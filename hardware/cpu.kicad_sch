@@ -4159,14 +4159,10 @@
 		)
 		(uuid "338e3e1a-f0a9-4562-92bf-325f0271ebfc")
 	)
-	(label "VCC_1V8_S3"
-		(at 93.98 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
+	(hierarchical_label "VCC_1V8_S3"
+		(shape output)
+		(at 93.98 139.7 0)
+		(effects (font (size 1.016 1.016)) (justify left))
 		(uuid "6006c3d8-3643-4491-9e1e-d0834b098fec")
 	)
 	(label "VCC_3V3_S3"
@@ -11329,5 +11325,121 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts (xy 213.36 129.54) (xy 212.09 129.54))
+		(stroke (width 0) (type default))
+		(uuid "937e1601-6f8c-46c0-8611-022eeac4f6b3")
+	)
+	(wire
+		(pts (xy 212.09 129.54) (xy 212.09 130.81))
+		(stroke (width 0) (type default))
+		(uuid "f3b91711-7f2c-4972-b7e5-e05934520c45")
+	)
+	(wire
+		(pts (xy 212.09 130.81) (xy 190.5 130.81))
+		(stroke (width 0) (type default))
+		(uuid "a1c8579a-5232-4ad4-b2ff-c791be3145b9")
+	)
+	(hierarchical_label "LCD_BIAS_SDA"
+		(shape bidirectional)
+		(at 190.5 130.81 180)
+		(effects (font (size 1.016 1.016)) (justify right))
+		(uuid "7e536d79-7e8d-41bd-8572-a091f02fb36d")
+	)
+	(wire
+		(pts (xy 213.36 142.24) (xy 212.09 142.24))
+		(stroke (width 0) (type default))
+		(uuid "2d2eaa70-1e29-49f0-912f-44085929a543")
+	)
+	(wire
+		(pts (xy 212.09 142.24) (xy 212.09 143.51))
+		(stroke (width 0) (type default))
+		(uuid "ca8b4bcb-8900-4cf1-a273-7fd52bd8282f")
+	)
+	(wire
+		(pts (xy 212.09 143.51) (xy 190.5 143.51))
+		(stroke (width 0) (type default))
+		(uuid "428d316f-6c0f-4b8a-bebd-b04d61c7f5a7")
+	)
+	(hierarchical_label "LCD_BIAS_SCL"
+		(shape output)
+		(at 190.5 143.51 180)
+		(effects (font (size 1.016 1.016)) (justify right))
+		(uuid "b1fef4db-9480-403b-9a90-a1a40827e790")
+	)
+	(wire
+		(pts (xy 213.36 134.62) (xy 190.5 134.62))
+		(stroke (width 0) (type default))
+		(uuid "40bc58ce-87fd-4c0a-97e6-3bf2b93e721f")
+	)
+	(hierarchical_label "LCD_ENP"
+		(shape output)
+		(at 190.5 134.62 180)
+		(effects (font (size 1.016 1.016)) (justify right))
+		(uuid "a2af85d8-d584-4d48-8dc8-f839797f7d05")
+	)
+	(wire
+		(pts (xy 213.36 137.16) (xy 190.5 137.16))
+		(stroke (width 0) (type default))
+		(uuid "8c00bab9-df30-409a-81e0-72715f8e4f65")
+	)
+	(hierarchical_label "LCD_ENN"
+		(shape output)
+		(at 190.5 137.16 180)
+		(effects (font (size 1.016 1.016)) (justify right))
+		(uuid "6a9c1658-1b06-4113-a22c-e997e89e6cb3")
+	)
+	(wire
+		(pts (xy 226.06 147.32) (xy 227.33 147.32))
+		(stroke (width 0) (type default))
+		(uuid "7f2233e2-b88b-4c90-9cec-5560c99db497")
+	)
+	(wire
+		(pts (xy 227.33 147.32) (xy 227.33 148.59))
+		(stroke (width 0) (type default))
+		(uuid "8fa62c0a-b394-4153-ab1f-77e9e24e14f9")
+	)
+	(wire
+		(pts (xy 227.33 148.59) (xy 248.92 148.59))
+		(stroke (width 0) (type default))
+		(uuid "d2a45ddf-abcb-43ff-8622-f9c276ccc42f")
+	)
+	(hierarchical_label "BL_PWM"
+		(shape output)
+		(at 248.92 148.59 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "c36ebb75-480d-42b5-960f-acabb40fb480")
+	)
+	(wire
+		(pts (xy 226.06 152.4) (xy 248.92 152.4))
+		(stroke (width 0) (type default))
+		(uuid "c2b8dd8b-db72-4f55-8ede-d6d95670f96f")
+	)
+	(hierarchical_label "BL_FAULT"
+		(shape input)
+		(at 248.92 152.4 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "6fc917ea-7a76-4bf2-98fd-19aae2e08d21")
+	)
+	(text "LCD bias  ·  I2C6_M0, address 0x3E"
+		(at 25.4 165.1 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "a6976ad4-4033-40c9-aa54-7eae5a7c12c9")
+	)
+	(text "JP3 79 SDA / GPIO0_C7     JP3 89 SCL / GPIO0_D0"
+		(at 25.4 167.64 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "434add6f-3f7c-493c-a09c-09e74bfcf8f3")
+	)
+	(text "JP3 83 ENP / GPIO0_C4     JP3 85 ENN / GPIO0_D3"
+		(at 25.4 170.18 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "79db1228-ebb9-477c-8f2d-430d7d0c7a46")
+	)
+	(text "JP3 94 PWM4_M0 / GPIO0_C5     JP3 98 FAULT / GPIO0_C6"
+		(at 25.4 172.72 0)
+		(effects (font (size 1.016 1.016)) (justify left))
+		(uuid "d8a10a6c-e485-4e80-a622-434ae3b852bc")
 	)
 )

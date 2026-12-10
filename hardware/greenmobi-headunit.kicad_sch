@@ -124,6 +124,41 @@
 				(justify left)
 			)
 		)
+		(pin "VCC_1V8_S3" output
+			(at 125.73 78.74 180)
+			(uuid "20133b49-9b02-4b28-84bb-d3794a4859c2")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_BIAS_SDA" bidirectional
+			(at 125.73 81.28 180)
+			(uuid "f27e00f0-1c05-4d14-9b20-5d64a34f4d2b")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_BIAS_SCL" output
+			(at 125.73 83.82 180)
+			(uuid "df996c3b-57ab-460e-9925-71828a95184f")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_ENP" output
+			(at 125.73 86.36 180)
+			(uuid "699e7d7a-49a7-4a34-8100-af12cfcfe386")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_ENN" output
+			(at 125.73 88.9 180)
+			(uuid "e1c5c643-1123-4c0a-97aa-70e67351c3b5")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "BL_PWM" output
+			(at 125.73 91.44 180)
+			(uuid "09982b1b-41c5-4e02-9059-0ebe32ae8b09")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "BL_FAULT" input
+			(at 125.73 93.98 180)
+			(uuid "fcec8dd2-3f10-457c-8f49-78f3598a9e15")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
 		(instances
 			(project "greenmobi-headunit"
 				(path "/79557e80-1d82-414a-b07b-4fe59d31f989"
@@ -295,7 +330,182 @@
 			(uuid "e9eb72e2-0ae7-4fee-9a47-be4e0a9e0669")
 			(effects (font (size 1.016 1.016)) (justify right))
 		)
+		(pin "VCC_1V8_S3" input
+			(at 125.73 45.72 180)
+			(uuid "306e33dc-9d8a-4f48-919f-16037351c971")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_BIAS_SDA" bidirectional
+			(at 125.73 48.26 180)
+			(uuid "9928d70c-b67a-402b-b0af-a667f16137ed")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_BIAS_SCL" input
+			(at 125.73 50.8 180)
+			(uuid "42ff6d87-354b-41c9-8f7f-950caff8e03f")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_ENP" input
+			(at 125.73 53.34 180)
+			(uuid "c7a59520-66e5-4c76-b101-ceb8d7f53a2c")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_ENN" input
+			(at 125.73 55.88 180)
+			(uuid "597ce0c4-27bf-41ba-9a0c-d18d9b6a65df")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "BL_PWM" input
+			(at 125.73 58.42 180)
+			(uuid "e8e2fad5-2594-463b-a6ec-02ae21d6a2f2")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "BL_FAULT" output
+			(at 125.73 60.96 180)
+			(uuid "ed651b09-069f-42d7-8c03-f0f176808547")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
 		(instances (project "greenmobi-headunit" (path "/79557e80-1d82-414a-b07b-4fe59d31f989" (page "4"))))
+	)
+	(wire
+		(pts (xy 101.6 78.74) (xy 125.73 78.74))
+		(stroke (width 0) (type default))
+		(uuid "248e92bd-0c3c-4a78-b222-8628d0d58bbe")
+	)
+	(label "VCC_1V8_S3"
+		(at 101.6 78.74 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "4100ca9c-4d3c-45a2-9d2a-fadd467df84e")
+	)
+	(wire
+		(pts (xy 101.6 81.28) (xy 125.73 81.28))
+		(stroke (width 0) (type default))
+		(uuid "7e253ff6-f49f-4bf2-8982-2bb4e7914a37")
+	)
+	(label "LCD_BIAS_SDA"
+		(at 101.6 81.28 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "a379724f-d79e-4e86-955d-f099016fa1e6")
+	)
+	(wire
+		(pts (xy 101.6 83.82) (xy 125.73 83.82))
+		(stroke (width 0) (type default))
+		(uuid "489de485-5e81-4f45-a777-413165a59c9c")
+	)
+	(label "LCD_BIAS_SCL"
+		(at 101.6 83.82 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "e309559e-2895-4bdc-9e83-2970c1ca4692")
+	)
+	(wire
+		(pts (xy 101.6 86.36) (xy 125.73 86.36))
+		(stroke (width 0) (type default))
+		(uuid "4e4a4e27-743d-4ac7-a46a-bbc096ce1146")
+	)
+	(label "LCD_ENP"
+		(at 101.6 86.36 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "7dfe31a9-5eeb-47b3-b6cc-5b0fb951ae36")
+	)
+	(wire
+		(pts (xy 101.6 88.9) (xy 125.73 88.9))
+		(stroke (width 0) (type default))
+		(uuid "c75d3c80-4cde-4eaa-ae14-fd8648fa672c")
+	)
+	(label "LCD_ENN"
+		(at 101.6 88.9 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "92d5986f-e693-4c5b-8881-354ef19c4dd5")
+	)
+	(wire
+		(pts (xy 101.6 91.44) (xy 125.73 91.44))
+		(stroke (width 0) (type default))
+		(uuid "6f68544f-ac60-499d-938f-e3b13c29c03b")
+	)
+	(label "BL_PWM"
+		(at 101.6 91.44 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "58f9bcfe-04ce-4cfd-8feb-20f318b06ccc")
+	)
+	(wire
+		(pts (xy 101.6 93.98) (xy 125.73 93.98))
+		(stroke (width 0) (type default))
+		(uuid "03412651-51a1-42e3-b21e-a7d7f49fdb48")
+	)
+	(label "BL_FAULT"
+		(at 101.6 93.98 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "c85bf5c0-26b6-4fc9-a3ca-385a63c13a90")
+	)
+	(wire
+		(pts (xy 101.6 45.72) (xy 125.73 45.72))
+		(stroke (width 0) (type default))
+		(uuid "7632f395-c7a4-4c9f-9b68-95519c5feee9")
+	)
+	(label "VCC_1V8_S3"
+		(at 101.6 45.72 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "9b4ffc3c-dbee-407f-8110-fa29758a0e92")
+	)
+	(wire
+		(pts (xy 101.6 48.26) (xy 125.73 48.26))
+		(stroke (width 0) (type default))
+		(uuid "825b8c89-e6c6-49a2-80c7-62d3cb7183e3")
+	)
+	(label "LCD_BIAS_SDA"
+		(at 101.6 48.26 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "4d7a7fdd-9a3c-4ce7-9ba2-83343bb684bd")
+	)
+	(wire
+		(pts (xy 101.6 50.8) (xy 125.73 50.8))
+		(stroke (width 0) (type default))
+		(uuid "404196a3-a8b8-40ba-ae67-cc612a915b20")
+	)
+	(label "LCD_BIAS_SCL"
+		(at 101.6 50.8 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "5c352c2f-c277-4fc6-b988-dfe4a878c4cb")
+	)
+	(wire
+		(pts (xy 101.6 53.34) (xy 125.73 53.34))
+		(stroke (width 0) (type default))
+		(uuid "46b21679-612b-4ab5-be30-c3cd30377c5d")
+	)
+	(label "LCD_ENP"
+		(at 101.6 53.34 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "13cc53a7-7b33-4b9f-87fb-876e60d084bd")
+	)
+	(wire
+		(pts (xy 101.6 55.88) (xy 125.73 55.88))
+		(stroke (width 0) (type default))
+		(uuid "61d7dc50-5563-41b4-91a2-52a6144a708e")
+	)
+	(label "LCD_ENN"
+		(at 101.6 55.88 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "de5c509e-3758-4a27-8842-1bd8b14de46a")
+	)
+	(wire
+		(pts (xy 101.6 58.42) (xy 125.73 58.42))
+		(stroke (width 0) (type default))
+		(uuid "62aa6e76-197b-4268-a33b-57e41acefeb2")
+	)
+	(label "BL_PWM"
+		(at 101.6 58.42 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "03075a07-e11f-4cf6-bf72-b1c5046fe113")
+	)
+	(wire
+		(pts (xy 101.6 60.96) (xy 125.73 60.96))
+		(stroke (width 0) (type default))
+		(uuid "1f646afa-fed1-4a3c-a75b-4028a4fc014f")
+	)
+	(label "BL_FAULT"
+		(at 101.6 60.96 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "8c120e25-80a2-4341-8f6b-8dde731043a0")
 	)
 	(sheet_instances
 		(path "/"

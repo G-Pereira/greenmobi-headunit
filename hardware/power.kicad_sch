@@ -5060,44 +5060,56 @@
 		(effects (font (size 1.05 1.05)) (justify right bottom))
 		(uuid "bfaa45d7-74ee-4c5b-9788-4a3ac5f1a382")
 	)
-	(label "LCD_VDDI"
+	(label "VCC_1V8_S3"
 		(at 29.21 252.73 0)
 		(effects (font (size 1.05 1.05)) (justify left bottom))
 		(uuid "00592e7a-3376-47df-977d-23449525424f")
 	)
-	(label "LCD_BIAS_SCL"
-		(at 29.21 255.27 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(hierarchical_label "LCD_BIAS_SCL"
+		(shape input)
+		(at 29.21 255.27 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "b0eae90f-fa65-4243-a3b2-22778b453e4e")
 	)
-	(label "LCD_BIAS_SDA"
-		(at 29.21 257.81 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(hierarchical_label "LCD_BIAS_SDA"
+		(shape bidirectional)
+		(at 29.21 257.81 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "4b4ae2af-8903-4b72-b4ae-466f41ad1c19")
 	)
-	(label "LCD_ENP"
-		(at 29.21 260.35 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(hierarchical_label "LCD_ENP"
+		(shape input)
+		(at 29.21 260.35 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "e582d5e4-5d01-40b0-b480-6a86cb13eff8")
 	)
-	(label "LCD_ENN"
-		(at 29.21 262.89 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(hierarchical_label "LCD_ENN"
+		(shape input)
+		(at 29.21 262.89 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "a1d4ddf4-6091-46a6-ae97-ab18f17b1eac")
 	)
-	(label "BL_PWM"
-		(at 29.21 265.43 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(hierarchical_label "BL_PWM"
+		(shape input)
+		(at 29.21 265.43 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "d46065a3-62ed-418e-ba00-b52edcd11cd1")
 	)
-	(label "BL_FAULT"
-		(at 29.21 267.97 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(hierarchical_label "BL_FAULT"
+		(shape output)
+		(at 29.21 267.97 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "9e859d45-daa3-4189-96b5-7df674aadcad")
 	)
-	(label "LCD_VDDI"
-		(at 96.52 247.65 0)
-		(effects (font (size 1.05 1.05)) (justify left bottom))
+	(wire
+		(pts (xy 85.09 247.65) (xy 96.52 247.65))
+		(stroke (width 0) (type default))
+		(uuid "7e422d7c-a61c-41dc-9fc9-3a119fbfe525")
+	)
+	(hierarchical_label "VCC_1V8_S3"
+		(shape input)
+		(at 85.09 247.65 180)
+		(effects (font (size 1.016 1.016)) (justify right))
 		(uuid "213e5109-612f-4072-9c4c-659950f2a309")
 	)
 	(label "LCD_BIAS_SCL"
@@ -5222,7 +5234,7 @@
 		(effects (font (size 1.05 1.05)) (justify left bottom))
 		(uuid "3a06fa27-71b8-4a0c-9173-98250f1b18d1")
 	)
-	(label "LCD_VDDI"
+	(label "VCC_1V8_S3"
 		(at 226.06 251.46 0)
 		(effects (font (size 1.05 1.05)) (justify left bottom))
 		(uuid "fff0f024-7daf-427f-a783-193a3870451c")
@@ -5297,7 +5309,7 @@
 		(stroke (width 0.254) (type solid))
 		(uuid "8d1847d2-f0d4-408f-a4a3-8576a0fbf8c6")
 	)
-	(text "LCD power control and programming"
+	(text "CM5 interface and service header"
 		(at 17.78 237.49 0)
 		(effects (font (size 2.1 2.1)) (justify left))
 		(uuid "668f5bd8-50b5-4a50-896a-466e9936d83a")
@@ -5307,12 +5319,12 @@
 		(stroke (width 0.254) (type solid))
 		(uuid "8e5a35bd-de33-4c60-a894-1be644d966ab")
 	)
-	(text "J7 logic is 1.8 V. Program the bias EEPROM to ±5.5 V with the LCD disconnected."
+	(text "CM5 controls the bias over I2C6_M0 at 0x3E. J7 exposes the 1.8 V signals for service."
 		(at 17.78 278.13 0)
 		(effects (font (size 1.1 1.1)) (justify left))
 		(uuid "f4133696-03fa-472f-8bb7-1647ac3c8e4b")
 	)
-	(text "Enable AVDD, then AVEE. Enable the backlight after panel initialization."
+	(text "Program the bias EEPROM with the LCD disconnected. Enable AVDD, AVEE, then backlight."
 		(at 17.78 281.94 0)
 		(effects (font (size 1.1 1.1)) (justify left))
 		(uuid "a623b350-3802-433d-9989-27da5c5aa01d")
@@ -6695,7 +6707,7 @@
 		(dnp no)
 		(uuid "7f003e49-8c58-4ad1-a51a-297c0de7414e")
 		(property "Reference" "J7" (at 58.42 256.794 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Value" "LCD power control / I2C" (at 58.42 258.826 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Value" "LCD service header" (at 58.42 258.826 0) (effects (font (size 1.016 1.016)) (justify left)))
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" (at 69.85 262.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "" (at 69.85 262.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "7137d313-5e3c-48f6-8ef5-ac3c337c3290"))
@@ -6776,7 +6788,7 @@
 		(dnp no)
 		(uuid "ce84ddcb-b07e-48bf-ab2b-e6053cdd1ffb")
 		(property "Reference" "R9" (at 151.13 254.254 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Value" "100k" (at 151.13 256.286 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Value" "4.7k" (at 151.13 256.286 0) (effects (font (size 1.016 1.016)) (justify left)))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 149.86 261.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "" (at 149.86 261.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "17503f51-e62e-4c44-8253-5381222f19d2"))
@@ -6813,7 +6825,7 @@
 		(dnp no)
 		(uuid "044f8373-bedd-4d4e-81e4-ced6e3ba4645")
 		(property "Reference" "R10" (at 175.26 254.254 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Value" "100k" (at 175.26 256.286 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Value" "4.7k" (at 175.26 256.286 0) (effects (font (size 1.016 1.016)) (justify left)))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 176.53 261.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "" (at 176.53 261.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "f39b32b0-957b-4067-878d-be8f09b3f53e"))
@@ -7311,7 +7323,7 @@
 		(dnp no)
 		(uuid "98c01824-4e7f-4deb-b5f1-ff4da8dbd983")
 		(property "Reference" "R16" (at 350.52 261.874 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Value" "100k" (at 350.52 263.906 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Value" "4.7k" (at 350.52 263.906 0) (effects (font (size 1.016 1.016)) (justify left)))
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 383.54 257.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "" (at 383.54 257.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "2938e1d4-2862-423c-b155-62ba76ffde30"))
