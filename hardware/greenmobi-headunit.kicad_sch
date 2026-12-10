@@ -43,6 +43,31 @@
 				(justify left top)
 			)
 		)
+		(pin "LCD_VDDI" input
+			(at 209.55 69.85 180)
+			(uuid "0eebe791-29b3-43e8-9ecf-214af01104f7")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_AVDD" input
+			(at 209.55 72.39 180)
+			(uuid "7bfa37ab-f31f-48c8-9812-d8fd7a6ad28d")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "LCD_AVEE" input
+			(at 209.55 74.93 180)
+			(uuid "48daf669-2d3b-4479-946d-160c0421493d")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "BL_LED_A" input
+			(at 209.55 77.47 180)
+			(uuid "afc640d4-3b29-4677-869b-b90e0821d4b3")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
+		(pin "BL_LED_K" input
+			(at 209.55 80.01 180)
+			(uuid "ca974bd4-1f23-4f3f-b78e-a0fc6225aa4b")
+			(effects (font (size 1.016 1.016)) (justify left))
+		)
 		(instances
 			(project "greenmobi-headunit"
 				(path "/79557e80-1d82-414a-b07b-4fe59d31f989"
@@ -106,6 +131,171 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts (xy 113.03 76.2) (xy 125.73 76.2))
+		(stroke (width 0) (type default))
+		(uuid "33f92d71-aa1b-4883-ad77-ff383de962a2")
+	)
+	(label "5V_CPU"
+		(at 113.03 76.2 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "22f16c41-106b-4803-9968-c7aa541813bf")
+	)
+	(wire
+		(pts (xy 194.31 69.85) (xy 209.55 69.85))
+		(stroke (width 0) (type default))
+		(uuid "05b25acc-6dec-46ee-bca6-b5a6bd43ec69")
+	)
+	(label "LCD_VDDI"
+		(at 194.31 69.85 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "02a9435f-7c8e-42d9-9b6a-a6d7ed1d3902")
+	)
+	(wire
+		(pts (xy 194.31 72.39) (xy 209.55 72.39))
+		(stroke (width 0) (type default))
+		(uuid "a8e603ec-96ce-41cd-9df2-3e438850fa2d")
+	)
+	(label "LCD_AVDD"
+		(at 194.31 72.39 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "06bb5fa7-8db2-4237-93fb-9ed8b8fd31df")
+	)
+	(wire
+		(pts (xy 194.31 74.93) (xy 209.55 74.93))
+		(stroke (width 0) (type default))
+		(uuid "326ad064-4f93-4df0-9afe-7fcb7390d89c")
+	)
+	(label "LCD_AVEE"
+		(at 194.31 74.93 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "8cc35b85-657b-4e6c-b3db-b0eec91c3a38")
+	)
+	(wire
+		(pts (xy 194.31 77.47) (xy 209.55 77.47))
+		(stroke (width 0) (type default))
+		(uuid "839c36b8-f8f2-408d-bdfb-a884bc6aa722")
+	)
+	(label "BL_LED_A"
+		(at 194.31 77.47 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "c0345dea-6ecc-4341-88dd-24ea3f3b0c18")
+	)
+	(wire
+		(pts (xy 194.31 80.01) (xy 209.55 80.01))
+		(stroke (width 0) (type default))
+		(uuid "193e9e77-e539-4ca9-81ee-d2d58c78f005")
+	)
+	(label "BL_LED_K"
+		(at 194.31 80.01 0)
+		(effects (font (size 1.016 1.016)) (justify left bottom))
+		(uuid "8e7c17e8-3f8c-4e07-a75e-58df2ad11dae")
+	)
+	(wire
+		(pts (xy 167.64 45.72) (xy 182.88 45.72))
+		(stroke (width 0) (type default))
+		(uuid "8f528672-e8b2-45d9-b42a-29b0d59137da")
+	)
+	(label "5V_CPU"
+		(at 182.88 45.72 180)
+		(effects (font (size 1.016 1.016)) (justify right bottom))
+		(uuid "f55445e9-837f-4757-90d7-dc92570c209e")
+	)
+	(wire
+		(pts (xy 167.64 48.26) (xy 182.88 48.26))
+		(stroke (width 0) (type default))
+		(uuid "896ae61e-a972-43fe-9712-6b3867e04052")
+	)
+	(label "LCD_VDDI"
+		(at 182.88 48.26 180)
+		(effects (font (size 1.016 1.016)) (justify right bottom))
+		(uuid "b54f3d03-2404-4b44-87c9-a2efa8179b53")
+	)
+	(wire
+		(pts (xy 167.64 50.8) (xy 182.88 50.8))
+		(stroke (width 0) (type default))
+		(uuid "2abb2e41-94f4-4c7c-996c-359566a73d7d")
+	)
+	(label "LCD_AVDD"
+		(at 182.88 50.8 180)
+		(effects (font (size 1.016 1.016)) (justify right bottom))
+		(uuid "5a7cd383-65f7-4ae7-a22b-1f98b7b28b66")
+	)
+	(wire
+		(pts (xy 167.64 53.34) (xy 182.88 53.34))
+		(stroke (width 0) (type default))
+		(uuid "89d468f5-9d8f-4970-95ae-1c303cb4f0d9")
+	)
+	(label "LCD_AVEE"
+		(at 182.88 53.34 180)
+		(effects (font (size 1.016 1.016)) (justify right bottom))
+		(uuid "fb00e853-5abb-4cec-af5d-0ee4ee609e61")
+	)
+	(wire
+		(pts (xy 167.64 55.88) (xy 182.88 55.88))
+		(stroke (width 0) (type default))
+		(uuid "51a79650-cce5-4b82-b721-977c5768d978")
+	)
+	(label "BL_LED_A"
+		(at 182.88 55.88 180)
+		(effects (font (size 1.016 1.016)) (justify right bottom))
+		(uuid "47c1aa59-0a03-4b2d-8b56-9a6f1cb5a402")
+	)
+	(wire
+		(pts (xy 167.64 58.42) (xy 182.88 58.42))
+		(stroke (width 0) (type default))
+		(uuid "141d76b4-61ca-4369-bafa-c703597d79c1")
+	)
+	(label "BL_LED_K"
+		(at 182.88 58.42 180)
+		(effects (font (size 1.016 1.016)) (justify right bottom))
+		(uuid "fe97ee87-2805-4c1c-b8da-89ec272deffb")
+	)
+	(sheet
+		(at 125.73 43.18)
+		(size 41.91 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type default))
+		(fill (color 0 0 0 0))
+		(uuid "45753ac1-862c-4446-ac18-12a43f4281c0")
+		(property "Sheetname" "Power" (at 125.73 42.4684 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
+		(property "Sheetfile" "power.kicad_sch" (at 125.73 64.9046 0) (effects (font (size 1.27 1.27)) (justify left top)))
+		(pin "5V_CPU" output
+			(at 167.64 45.72 0)
+			(uuid "1c7f9b4f-169d-4a8b-8310-936a11afd8c8")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "LCD_VDDI" output
+			(at 167.64 48.26 0)
+			(uuid "19b48ae8-97d0-41cb-9045-a96b76fca11f")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "LCD_AVDD" output
+			(at 167.64 50.8 0)
+			(uuid "0a5e7364-1528-4444-bdb1-e86851b7fe78")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "LCD_AVEE" output
+			(at 167.64 53.34 0)
+			(uuid "7963c93f-8a87-4226-92f8-c97df1d8167e")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "BL_LED_A" output
+			(at 167.64 55.88 0)
+			(uuid "a0bed966-cece-468f-ac25-6342ddb049a4")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(pin "BL_LED_K" output
+			(at 167.64 58.42 0)
+			(uuid "e9eb72e2-0ae7-4fee-9a47-be4e0a9e0669")
+			(effects (font (size 1.016 1.016)) (justify right))
+		)
+		(instances (project "greenmobi-headunit" (path "/79557e80-1d82-414a-b07b-4fe59d31f989" (page "4"))))
 	)
 	(sheet_instances
 		(path "/"
